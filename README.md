@@ -1,5 +1,6 @@
 
 * Music Sales Revenue Analytics Dashboard *
+  
        An interactive Microsoft Power BI project that explores music-store business performance through sales, quantity, and customer analysis. The report combines data modelling, DAX calculations, calculated columns, table relationships, report-page tooltips, and interactive visualizations to turn raw data into useful business insights.
   
 Project Overview :-
